@@ -14,16 +14,16 @@ $projects = [
         ]
     ],
     [
-        "title" => "stacksTUI",
-        "description" => "A terminal-based interface for the UNO card game, built on top of stackslib.",
-        "image" => "assets/projects/stackstui.png",
+        "title" => "Stacks",
+        "description" => "A Linux client for the UNO card game, built with GTK4 and libadwaita.",
+        "image" => "assets/projects/stacks.svg",
         "language" => "Python",
         "language_class" => "python",
         "status" => "ALPHA",
         "links" => [
             [
                 "label" => "Check out",
-                "url" => "https://github.com/workonfire/stacksTUI"
+                "url" => "https://github.com/workonfire/Stacks"
             ]
         ]
     ],
@@ -58,16 +58,16 @@ $projects = [
         ]
     ],
     [
-        "title" => "Stacks",
-        "description" => "A Linux client for the UNO card game, built with GTK4 and libadwaita.",
-        "image" => "assets/projects/stacks.svg",
+        "title" => "stacksTUI",
+        "description" => "A terminal-based interface for the UNO card game, built on top of stackslib.",
+        "image" => "assets/projects/stackstui.png",
         "language" => "Python",
         "language_class" => "python",
         "status" => "ALPHA",
         "links" => [
             [
                 "label" => "Check out",
-                "url" => "https://github.com/workonfire/Stacks"
+                "url" => "https://github.com/workonfire/stacksTUI"
             ]
         ]
     ],
