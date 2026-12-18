@@ -19,7 +19,6 @@ $projects = [
         "image" => "assets/projects/stacks.svg",
         "language" => "Python",
         "language_class" => "python",
-        "status" => "ALPHA",
         "links" => [
             [
                 "label" => "Check out",
